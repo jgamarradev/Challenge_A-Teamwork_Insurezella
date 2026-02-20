@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insurezella — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <!-- Top header: barra superior informativa -->
+    <div class="top-header">
+      <div class="top-header__inner">
+        <p class="top-header__message">Want to Connect with us?</p>
+        <div class="top-header__contact">
+          <a href="mailto:support@insurezella.com" class="top-header__link">
+            <span class="top-header__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </span>
+            Mail us: support@insurezella.com
+          </a>
+          <a href="tel:+18772270774" class="top-header__link">
+            <span class="top-header__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            Call us: (877) 227 0774
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main header: logo, navegación, CTA -->
+    <div class="main-header">
+      <div class="main-header__inner">
+        <div class="main-header__left-group">
+          <a href="/" class="main-header__logo" aria-label="Insurezella - Inicio">
+            <span class="logo-tile">
+              <img src="assets/logo.png" alt="Insurezella" class="logo-tile__img" width="56" height="56" />
+            </span>
+          </a>
+          <button type="button" class="main-header__burger" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="mobile-menu">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </button>
+          <span class="main-header__headline">Want to Connect?</span>
+        </div>
+
+        <nav id="nav-main" class="main-header__nav" aria-label="Navegación principal">
+          <ul class="nav-list">
+            <li><a href="/">Home</a></li>
+            <li class="nav-list__item--dropdown">
+              <a href="/find-insurance" aria-haspopup="true" aria-expanded="false">
+                Find Insurance
+                <span class="nav-list__caret" aria-hidden="true">▼</span>
+              </a>
+              <ul class="nav-list__sub" hidden>
+                <li><a href="/find-insurance/auto">Auto</a></li>
+                <li><a href="/find-insurance/home">Home</a></li>
+                <li><a href="/find-insurance/life">Life</a></li>
+              </ul>
+            </li>
+            <li><a href="/learn">Learn</a></li>
+            <li><a href="/about">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="main-header__contact-mobile">
+          <a href="mailto:support@insurezella.com" class="top-header__link">
+            <span class="top-header__icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </span>
+            Mail us
+          </a>
+          <a href="tel:+18772270774" class="top-header__link">
+            <span class="top-header__icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            Call us
+          </a>
+        </div>
+
+        <a href="tel:+18772270774" class="main-header__cta cta-pill">
+          Call Us Now
+          <span class="cta-pill__arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Panel móvil: menú desplegable -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu__inner">
+        <ul class="mobile-menu__list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/find-insurance">Find Insurance</a></li>
+          <li><a href="/learn">Learn</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a href="tel:+18772270774" class="mobile-menu__cta cta-pill">Call Us Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- ========== BANNER ========== -->
+    <section class="banner">
+      <div class="banner__inner">
+        <div class="banner__content">
+          <div class="banner__content-inner">
+            <h1 class="banner__heading">YOUR GUIDE TO QUALITY COVERAGE</h1>
+            <p class="banner__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+              incididunt ut labore et dolore magna aliqua.</p>
+            <a href="/find-insurance" class="banner__button">FIND PLANS</a>
+          </div>
+        </div>
+        <div class="banner__image-wrap">
+          <img src="assets/hero-bg.jpg" alt="Happy family together" class="banner__image" width="900" height="600"
+            loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ICON GRID ========== -->
+    <section class="icon-grid scroll-reveal scroll-reveal--fade-up">
+      <div class="icon-grid__inner">
+        <div class="icon-grid__track" aria-roledescription="carousel" aria-label="Insurance categories">
+          <div class="icon-grid__slides">
+            <div class="icon-grid__slide">
+              <a href="/find-insurance/health" class="icon-grid__card">
+                <span class="icon-grid__icon" aria-hidden="true">
+                  <img src="assets/health-insurance-icon.png" alt="" class="icon-grid__icon-img" />
+                </span>
+                <span class="icon-grid__title">Health<br>insurance</span>
+              </a>
+              <a href="/find-insurance/medicare-supplement" class="icon-grid__card">
+                <span class="icon-grid__icon" aria-hidden="true">
+                  <img src="assets/medicare-supplement-icon.png" alt="" class="icon-grid__icon-img" />
+                </span>
+                <span class="icon-grid__title">Medicare<br>supplement</span>
+              </a>
+            </div>
+            <div class="icon-grid__slide">
+              <a href="/find-insurance/medicare-advantage" class="icon-grid__card">
+                <span class="icon-grid__icon" aria-hidden="true">
+                  <img src="assets/health-insurance-icon.png" alt="" class="icon-grid__icon-img" />
+                </span>
+                <span class="icon-grid__title">Medicare<br>Advantage</span>
+              </a>
+              <a href="/find-insurance/life" class="icon-grid__card">
+                <span class="icon-grid__icon" aria-hidden="true">
+                  <img src="assets/life-insurance-icon.png" alt="" class="icon-grid__icon-img" />
+                </span>
+                <span class="icon-grid__title">Life<br>insurance</span>
+              </a>
+            </div>
+            <div class="icon-grid__slide icon-grid__slide--single">
+              <a href="/find-insurance/aca" class="icon-grid__card">
+                <span class="icon-grid__icon" aria-hidden="true">
+                  <img src="assets/medicare-supplement-icon.png" alt="" class="icon-grid__icon-img" />
+                </span>
+                <span class="icon-grid__title">ACA<br>obamacare</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="icon-grid__dots" role="tablist" aria-label="Slider pages">
+          <button type="button" class="icon-grid__dot icon-grid__dot--active" role="tab" aria-selected="true"
+            aria-label="Slide 1" data-slide="0"></button>
+          <button type="button" class="icon-grid__dot" role="tab" aria-selected="false" aria-label="Slide 2"
+            data-slide="1"></button>
+          <button type="button" class="icon-grid__dot" role="tab" aria-selected="false" aria-label="Slide 3"
+            data-slide="2"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA-INFO ========== -->
+    <section class="cta-info scroll-reveal scroll-reveal--fade-up">
+      <div class="cta-info__inner">
+        <div class="cta-info__media">
+          <span class="cta-info__dot cta-info__dot--large" aria-hidden="true"></span>
+          <span class="cta-info__dot cta-info__dot--small" aria-hidden="true"></span>
+          <div class="cta-info__image-wrap">
+            <img src="assets/committed-help.png" alt="Insurezella team member" class="cta-info__image" width="600"
+              height="600" loading="lazy" />
+          </div>
+        </div>
+        <div class="cta-info__content">
+          <div class="cta-info__content-inner">
+            <h2 class="cta-info__title">Committed to help you find the right plan</h2>
+            <p class="cta-info__text">Insurance is an important financial tool that can help you protect yourself and your
+              loved ones from financial losses in the event of an unexpected event. It is important to consider your
+              individual needs and circumstances when choosing the right insurance coverage for you and your family.</p>
+            <a href="/about" class="cta-info__button">ABOUT INSUREZELLA</a>
+            <div class="cta-info__microfeatures">
+              <div class="cta-info__microfeature">
+                <span class="cta-info__microfeature-icon" aria-hidden="true">
+                  <img src="assets/obamacare-icon.png" alt="" class="cta-info__microfeature-icon-img" />
+                </span>
+                <span class="cta-info__microfeature-text"><strong>Save Money</strong><br />Compare Plans</span>
+              </div>
+              <div class="cta-info__microfeature">
+                <span class="cta-info__microfeature-icon" aria-hidden="true">
+                  <img src="assets/life-insurance-icon.png" alt="" class="cta-info__microfeature-icon-img" />
+                </span>
+                <span class="cta-info__microfeature-text"><strong>Licensed</strong><br />Agents</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== INFO GRID ========== -->
+    <section class="info-grid scroll-reveal scroll-reveal--fade-up">
+      <div class="info-grid__inner">
+        <h2 class="info-grid__title">Pick the insurance that suits your needs.</h2>
+        <div class="info-grid__list scroll-reveal scroll-reveal--stagger">
+          <article class="info-grid__item">
+            <span class="info-grid__icon" aria-hidden="true">
+              <img src="assets/health-insurance-icon.png" alt="" class="info-grid__icon-img" />
+            </span>
+            <h3 class="info-grid__item-title">Health Insurance</h3>
+            <p class="info-grid__item-desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              Lorem Ipsum is simply dummy</p>
+          </article>
+          <article class="info-grid__item">
+            <span class="info-grid__icon" aria-hidden="true">
+              <img src="assets/medicare-supplement-icon.png" alt="" class="info-grid__icon-img" />
+            </span>
+            <h3 class="info-grid__item-title">Medicare Supplement</h3>
+            <p class="info-grid__item-desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              Lorem Ipsum is simply dummy</p>
+          </article>
+          <article class="info-grid__item">
+            <span class="info-grid__icon" aria-hidden="true">
+              <img src="assets/life-insurance-icon.png" alt="" class="info-grid__icon-img" />
+            </span>
+            <h3 class="info-grid__item-title">Life Insurance</h3>
+            <p class="info-grid__item-desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              Lorem Ipsum is simply dummy</p>
+          </article>
+          <article class="info-grid__item">
+            <span class="info-grid__icon" aria-hidden="true">
+              <img src="assets/medicare-icon.png" alt="" class="info-grid__icon-img" />
+            </span>
+            <h3 class="info-grid__item-title">Medicare Advantage</h3>
+            <p class="info-grid__item-desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              Lorem Ipsum is simply dummy</p>
+          </article>
+          <article class="info-grid__item">
+            <span class="info-grid__icon" aria-hidden="true">
+              <img src="assets/obamacare-icon.png" alt="" class="info-grid__icon-img" />
+            </span>
+            <h3 class="info-grid__item-title">ACA / Obamacare</h3>
+            <p class="info-grid__item-desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              Lorem Ipsum is simply dummy</p>
+          </article>
+          <article class="info-grid__item">
+            <span class="info-grid__icon" aria-hidden="true">
+              <img src="assets/short-term-icon.png" alt="" class="info-grid__icon-img" />
+            </span>
+            <h3 class="info-grid__item-title">Short-Term Medical</h3>
+            <p class="info-grid__item-desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              Lorem Ipsum is simply dummy</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA-INFO (copy only, no microfeatures) ========== -->
+    <section class="cta-info cta-info--no-microfeatures scroll-reveal scroll-reveal--fade-up">
+      <div class="cta-info__inner">
+        <div class="cta-info__media">
+          <span class="cta-info__dot cta-info__dot--large" aria-hidden="true"></span>
+          <span class="cta-info__dot cta-info__dot--small" aria-hidden="true"></span>
+          <div class="cta-info__image-wrap">
+            <img src="assets/comprehensive-coverage.jpg" alt="Professional support" class="cta-info__image" width="600"
+              height="600" loading="lazy" />
+          </div>
+        </div>
+        <div class="cta-info__content">
+          <div class="cta-info__content-inner">
+            <h2 class="cta-info__title">Protecting people, one policy at a time.</h2>
+            <p class="cta-info__text">We are committed to delivering the highest standards of protection, tailored to meet
+              the unique needs of each individual and family. Our dedicated team of professionals works tirelessly to
+              offer comprehensive insurance solutions that not only safeguard your assets but also offer you the support
+              and assistance you need in times of uncertainty.</p>
+            <a href="/learn" class="cta-info__button">LEARN MORE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== POSTS GRID ========== -->
+    <section class="posts-grid">
+      <div class="posts-grid__inner">
+        <h2 class="posts-grid__title">We're here to help.</h2>
+        <div class="posts-grid__track" aria-roledescription="carousel" aria-label="Service cards">
+          <div class="posts-grid__slides">
+            <div class="posts-grid__slide">
+              <article class="posts-grid__card scroll-reveal scroll-reveal--from-left">
+                <div class="posts-grid__card-image-wrap">
+                  <img src="assets/doctor.jpg" alt="Health care" class="posts-grid__card-image" width="600" height="280"
+                    loading="lazy" />
+                </div>
+                <div class="posts-grid__card-content">
+                  <h3 class="posts-grid__card-title">Health Insurance</h3>
+                  <p class="posts-grid__card-desc">Get the Coverage You Need Today. Speak with an Agent to Learn about Our
+                    Plan Options Now. Our Health Insurance Agency Provides You with Plans That Meet Your Needs.</p>
+                  <a href="/find-insurance/health" class="posts-grid__card-link">Compare plans →</a>
+                </div>
+              </article>
+              <article class="posts-grid__card scroll-reveal scroll-reveal--from-right">
+                <div class="posts-grid__card-image-wrap">
+                  <img src="assets/family-together.jpg" alt="Family" class="posts-grid__card-image" width="600"
+                    height="280" loading="lazy" />
+                </div>
+                <div class="posts-grid__card-content">
+                  <h3 class="posts-grid__card-title">Life Insurance</h3>
+                  <p class="posts-grid__card-desc">Life insurance allows you to save and build wealth over time while also
+                    protecting your family should the worst happen.</p>
+                  <a href="/find-insurance/life" class="posts-grid__card-link">Compare plans →</a>
+                </div>
+              </article>
+            </div>
+            <div class="posts-grid__slide">
+              <article class="posts-grid__card scroll-reveal scroll-reveal--from-left">
+                <div class="posts-grid__card-image-wrap">
+                  <img src="assets/medical-appointment.jpg" alt="Documents and planning" class="posts-grid__card-image"
+                    width="600" height="280" loading="lazy" />
+                </div>
+                <div class="posts-grid__card-content">
+                  <h3 class="posts-grid__card-title">Medicare Supplement</h3>
+                  <p class="posts-grid__card-desc">Medicare Supplement plans help cover costs that Original Medicare
+                    doesn't. We'll help you compare options and find the right fit.</p>
+                  <a href="/find-insurance/medicare-supplement" class="posts-grid__card-link">View plans →</a>
+                </div>
+              </article>
+              <article class="posts-grid__card scroll-reveal scroll-reveal--from-right">
+                <div class="posts-grid__card-image-wrap">
+                  <img src="assets/man-signing.jpg" alt="Advisor conversation" class="posts-grid__card-image"
+                    width="600" height="280" loading="lazy" />
+                </div>
+                <div class="posts-grid__card-content">
+                  <h3 class="posts-grid__card-title">Medicare Advantage</h3>
+                  <p class="posts-grid__card-desc">Medicare Advantage plans bundle hospital, medical and often
+                    prescription drug coverage. Explore plans with a licensed agent.</p>
+                  <a href="/find-insurance/medicare-advantage" class="posts-grid__card-link">View plans →</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="posts-grid__dots" role="tablist" aria-label="Slider pages">
+          <button type="button" class="posts-grid__dot posts-grid__dot--active" role="tab" aria-selected="true"
+            aria-label="Slide 1" data-slide="0"></button>
+          <button type="button" class="posts-grid__dot" role="tab" aria-selected="false" aria-label="Slide 2"
+            data-slide="1"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="site-footer__card scroll-reveal scroll-reveal--fade-up">
+      <div class="site-footer__inner">
+        <div class="site-footer__block1">
+          <div class="site-footer__brand">
+            <div class="site-footer__brand-head">
+              <a href="/" class="site-footer__logo" aria-label="Insurezella - Inicio">
+                <span class="logo-tile">
+                  <img src="assets/logo.png" alt="Insurezella" class="logo-tile__img" width="56" height="56" />
+                </span>
+              </a>
+              <p class="site-footer__claim">"Discover the Peace of Mind You Deserve with Insurezella "Your Reliable
+                Insurance Umbrella""</p>
+            </div>
+            <div class="site-footer__social">
+              <a href="#" class="site-footer__social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg></a>
+              <a href="#" class="site-footer__social-link" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg></a>
+              <a href="#" class="site-footer__social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg></a>
+              <a href="#" class="site-footer__social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg></a>
+            </div>
+          </div>
+          <div class="site-footer__services">
+            <h3 class="site-footer__heading">Services</h3>
+            <ul class="site-footer__list">
+              <li><a href="/find-insurance/health" class="site-footer__link"><span class="site-footer__list-icon"
+                    aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2">
+                      <path d="M12 3a9 9 0 0 0-9 9c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2a9 9 0 0 0-9-9z" />
+                      <line x1="12" y1="3" x2="12" y2="21" />
+                    </svg></span>Health Insurance</a></li>
+              <li><a href="/find-insurance/life" class="site-footer__link"><span class="site-footer__list-icon"
+                    aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2">
+                      <path
+                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                    </svg></span>Life Insurance</a></li>
+              <li><a href="/find-insurance/medicare-supplement" class="site-footer__link"><span
+                    class="site-footer__list-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <line x1="2" y1="10" x2="22" y2="10" />
+                    </svg></span>Medicare Supplement</a></li>
+              <li><a href="/find-insurance/medicare-advantage" class="site-footer__link"><span
+                    class="site-footer__list-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="2" y="3" width="20" height="14" rx="2" />
+                      <line x1="8" y1="21" x2="16" y2="21" />
+                      <line x1="12" y1="17" x2="12" y2="21" />
+                    </svg></span>Medicare Advantage</a></li>
+              <li><a href="/find-insurance/aca" class="site-footer__link"><span class="site-footer__list-icon"
+                    aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2">
+                      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg></span>(ACA) Obamacare</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__stripe site-footer__stripe--mobile" aria-hidden="true"></div>
+        <div class="site-footer__block2">
+          <div class="site-footer__right">
+            <div class="site-footer__company">
+              <h3 class="site-footer__heading">Company</h3>
+              <ul class="site-footer__list">
+                <li><a href="/about" class="site-footer__link">About Us</a></li>
+                <li><a href="/careers" class="site-footer__link">Careers</a></li>
+                <li><a href="/news" class="site-footer__link">Industry news</a></li>
+                <li><a href="/privacy" class="site-footer__link">Privacy Policy</a></li>
+                <li><a href="/terms" class="site-footer__link">Terms &amp; Conditions</a></li>
+              </ul>
+            </div>
+            <div class="site-footer__contact">
+              <h3 class="site-footer__heading">Get In Touch</h3>
+              <div class="site-footer__contact-list">
+                <a href="mailto:support@insurezella.com" class="site-footer__contact-item"><span
+                    class="site-footer__contact-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                      <polyline points="22,6 12,13 2,6" />
+                    </svg></span>Email: support@insurezella.com</a>
+                <a href="tel:+18772270774" class="site-footer__contact-item"><span class="site-footer__contact-icon"
+                    aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2">
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg></span>Tel: +18772270774</a>
+                <span class="site-footer__contact-item"><span class="site-footer__contact-icon" aria-hidden="true"><svg
+                      width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="M12 6v6l4 2" />
+                    </svg></span>Hours: Mon–Fri 9:00AM – 5:00PM</span>
+                <span class="site-footer__contact-item site-footer__contact-item--address"><span
+                    class="site-footer__contact-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg></span>300 SE 2nd Street Suite 600<br />Ft. Lauderdale FL 33301</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer__stripe site-footer__stripe--desktop" aria-hidden="true"></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
