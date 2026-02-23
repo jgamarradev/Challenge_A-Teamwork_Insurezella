@@ -1,8 +1,3 @@
-/**
- * Insurezella — Home
- * Script para el header: menú hamburguesa y dropdown "Find Insurance"
- */
-
 (function () {
   "use strict";
 
@@ -12,7 +7,6 @@
   const dropdownTrigger = document.querySelector('.nav-list__item--dropdown > a');
   const dropdownSub = document.querySelector(".nav-list__sub");
 
-  // ----- Menú hamburguesa (móvil) -----
   if (burger && mobileMenu) {
     function openMenu() {
       burger.setAttribute("aria-expanded", "true");
@@ -38,17 +32,14 @@
 
     burger.addEventListener("click", toggleMenu);
 
-    // Cerrar al hacer clic en el overlay (fondo oscuro)
     mobileMenu.addEventListener("click", function (e) {
       if (e.target === mobileMenu) closeMenu();
     });
 
-    // Cerrar al hacer clic en un enlace del menú móvil
     mobileMenu.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", closeMenu);
     });
 
-    // Cerrar con Escape
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && mobileMenu.classList.contains("is-open")) {
         closeMenu();
@@ -56,7 +47,6 @@
     });
   }
 
-  // ----- Dropdown "Find Insurance" (desktop) -----
   if (dropdownTrigger && dropdownSub) {
     const parent = dropdownTrigger.closest(".nav-list__item--dropdown");
 
@@ -75,7 +65,6 @@
     parent.addEventListener("mouseenter", openDropdown);
     parent.addEventListener("mouseleave", closeDropdown);
 
-    // Clic en el trigger: toggle en desktop (evitar navegación si hay submenú visible)
     dropdownTrigger.addEventListener("click", function (e) {
       if (window.innerWidth <= 768) return;
       e.preventDefault();
@@ -88,7 +77,6 @@
     });
   }
 
-  // ----- Icon grid: mobile slider (2 columns, 3 dots) -----
   const iconGridTrack = document.querySelector(".icon-grid__track");
   const iconGridSlides = document.querySelector(".icon-grid__slides");
   const iconGridDots = document.querySelectorAll(".icon-grid__dot");
@@ -131,7 +119,6 @@
   window.addEventListener("resize", initIconGridSlider);
   window.addEventListener("load", initIconGridSlider);
 
-  // ----- Posts grid: mobile slider (2 columns per slide, 2 dots) -----
   const postsGridSlides = document.querySelector(".posts-grid__slides");
   const postsGridDots = document.querySelectorAll(".posts-grid__dot");
   const postsGridBreakpoint = 768;
@@ -173,7 +160,6 @@
   window.addEventListener("resize", initPostsGridSlider);
   window.addEventListener("load", initPostsGridSlider);
 
-  // ----- CTA-Info dots: animación ligada al scroll (parallax + aparición) -----
   const ctaInfoSections = document.querySelectorAll(".cta-info");
   const parallaxFactorLarge = 0.12;
   const parallaxFactorSmall = -0.08;
@@ -194,7 +180,6 @@
       const sectionBottom = rect.bottom;
       const sectionTop = rect.top;
 
-      // Visibilidad: 0 cuando la sección está fuera (abajo o arriba), 1 cuando está a la vista
       let visibility = 0;
       if (sectionBottom > 0 && sectionTop < vh) {
         const visibleHeight = Math.min(sectionBottom, vh) - Math.max(sectionTop, 0);
@@ -202,16 +187,13 @@
       }
       const visibilityEased = visibility * visibility * (3 - 2 * visibility);
 
-      // Scale: de 0.5 a 1 al entrar en viewport
       const scale = 0.5 + 0.5 * visibilityEased;
       const opacity = Math.min(1, visibilityEased * 1.2);
 
-      // Parallax Y: el dot se mueve un poco respecto al scroll (sensación de profundidad)
       const parallaxY = (viewportCenter - sectionCenterY) * 0.5;
       const largeParallax = parallaxY * parallaxFactorLarge;
       const smallParallax = parallaxY * parallaxFactorSmall;
 
-      // Rotación sutil según scroll (grande gira un poco más)
       const rotate = (sectionCenterY - viewportCenter) * 0.03;
 
       dotLarge.style.setProperty("--dot-scale", String(scale));
@@ -240,7 +222,6 @@
     updateCtaInfoDots();
   }
 
-  // ----- Scroll Reveal: secciones que aparecen al hacer scroll (estilo LOA) -----
   const revealEls = document.querySelectorAll(".scroll-reveal");
   if (revealEls.length && "IntersectionObserver" in window) {
     const observer = new IntersectionObserver(
